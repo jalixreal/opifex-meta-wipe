@@ -1,0 +1,25 @@
+{
+  "name": "opifex-meta-wipe",
+  "version": "1.0.0",
+  "description": "OPİFEX META WIPE - JPEG ve PNG görsellerindeki gizli EXIF, GPS konum ve metin metadata bloklarını sıfır bağımlılıkla temizler",
+  "main": "opifex_meta_wipe.js",
+  "bin": {
+    "opifex-meta-wipe": "./opifex_meta_wipe.js"
+  },
+  "scripts": {
+    "start": "node opifex_meta_wipe.js"
+  },
+  "keywords": [
+    "privacy",
+    "exif",
+    "metadata",
+    "jpeg",
+    "png",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
